@@ -4,7 +4,7 @@ I work in markets and build consumer products on nights and weekends. I also wri
 
 ## Building
 
-**[Pause](https://github.com/amandaskurk/pause)** is an iOS app that puts a moment between the urge to scroll and the scroll. It's in TestFlight, and you can [join the beta](https://pauseapp.us/beta). SwiftUI, Supabase and the Claude API.
+**[Pause](https://github.com/amandaskurk/pause)** is an iOS app that puts a moment between the urge to scroll and the scroll. It's in TestFlight beta, and you can [ask for an invite](https://pauseapp.us). SwiftUI, Supabase and the Claude API.
 
 **[Pupil](https://meetpupil.com)** sets up blind dates with no photos, profiles or swiping. It's in development.
 
